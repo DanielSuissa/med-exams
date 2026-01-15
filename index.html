@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מבחן טוקסיקולוגיה - 200 שאלות</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>מבחן טוקסיקולוגיה</h1>
+            <p class="subtitle">200 שאלות אמריקאיות</p>
+        </header>
+
+        <div id="start-screen" class="screen active">
+            <div class="welcome-box">
+                <h2>ברוכים הבאים למבחן!</h2>
+                <p>המבחן כולל 200 שאלות בנושא טוקסיקולוגיה</p>
+                <p>לכל שאלה יש 4 אפשרויות תשובה</p>
+                <p>לאחר בחירת תשובה, תוכל לראות את התשובה הנכונה וההסבר</p>
+                <button id="start-btn" class="btn btn-primary">התחל מבחן</button>
+            </div>
+        </div>
+
+        <div id="exam-screen" class="screen">
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress-fill"></div>
+                <span class="progress-text" id="progress-text">0/200</span>
+            </div>
+
+            <div class="question-card">
+                <div class="question-header">
+                    <span class="question-number" id="question-number">שאלה 1</span>
+                    <span class="score" id="current-score">ניקוד: 0/0</span>
+                </div>
+                <h2 class="question-text" id="question-text"></h2>
+                <div class="options" id="options-container"></div>
+                <div class="explanation" id="explanation"></div>
+                <div class="navigation">
+                    <button id="prev-btn" class="btn btn-secondary" disabled>שאלה קודמת</button>
+                    <button id="next-btn" class="btn btn-primary" disabled>שאלה הבאה</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="results-screen" class="screen">
+            <div class="results-box">
+                <h2>תוצאות המבחן</h2>
+                <div class="final-score">
+                    <div class="score-circle">
+                        <span id="final-score">0</span>
+                        <span class="score-label">מתוך 200</span>
+                    </div>
+                </div>
+                <div class="percentage" id="percentage">0%</div>
+                <div class="evaluation" id="evaluation"></div>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="stat-label">תשובות נכונות:</span>
+                        <span class="stat-value" id="correct-count">0</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-label">תשובות שגויות:</span>
+                        <span class="stat-value" id="wrong-count">0</span>
+                    </div>
+                </div>
+                <button id="restart-btn" class="btn btn-primary">התחל מחדש</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="app-fixed.js"></script>
+</body>
+</html>
